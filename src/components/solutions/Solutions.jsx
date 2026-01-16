@@ -15,7 +15,7 @@ export default function Solutions() {
         <div className="solutions-hero">
           <h1>Pathways</h1>
           <p className="tagline">Automating product management tasks so teams focus on outcomes.</p>
-          <span className="coming-soon">Coming Soon</span>
+          <span className="coming-soon"><a href="https://pathways.synapsesolves.com" target="_blank" rel="noopener noreferrer">Check out the Demo</a></span>
         </div>
       </section>
 
