@@ -62,6 +62,15 @@
   transition: all 0.3s ease;
 }
 
+.solutions-eyebrow {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(0, 255, 255, 0.7);
+  margin: 0 0 0.75rem;
+}
+
 .solutions-hero h1 {
   font-family: 'Orbitron', sans-serif;
   letter-spacing: 0.1em;
@@ -85,7 +94,7 @@
   background: rgba(0, 255, 255, 0.12);
   color: rgba(0, 255, 255, 0.95);
   padding: 8px 16px;
-  border-radius: 999px;
+  border-radius: 8px;
   font-weight: 700;
   font-family: 'Orbitron', sans-serif;
   border: 1px solid rgba(0, 255, 255, 0.25);
@@ -94,6 +103,16 @@
   letter-spacing: 0.05em;
   text-transform: uppercase;
   animation: glow 2s ease-in-out infinite;
+}
+
+.coming-soon a,
+.coming-soon a:visited {
+  color: rgba(0, 255, 255, 0.95);
+  text-decoration: none;
+}
+
+.coming-soon a:hover {
+  color: #fff;
 }
 
 @keyframes glow {

@@ -1,6 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Inter:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
 
-/* ...existing code... */
+:root {
+  --synapse-cyan: rgba(0, 255, 255, 0.9);
+  --synapse-cyan-soft: rgba(0, 255, 255, 0.65);
+  --synapse-cyan-glow: rgba(0, 255, 255, 0.4);
+  --synapse-white: rgba(255, 255, 255, 0.92);
+  --synapse-muted: rgba(255, 255, 255, 0.75);
+}
 
 h1, h2, h3 {
   font-family: 'Orbitron', sans-serif;
@@ -10,102 +16,223 @@ h1, h2, h3 {
 html, body {
   margin: 0;
   padding: 0;
-  background: white;
+  background: #050508;
 }
 
 .page {
   scroll-behavior: smooth;
-  background-image: url("/brain_background_boomerang.gif");
-  background-size: cover;           /* maintains aspect ratio */
-  background-position: center;      /* centers image */
+  background-image:
+    linear-gradient(180deg, rgba(5, 5, 12, 0.55) 0%, rgba(5, 5, 12, 0.35) 40%, rgba(5, 5, 12, 0.7) 100%),
+    url("/brain_background_boomerang.gif");
+  background-size: cover;
+  background-position: center;
   background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
+/* ===== HERO ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 6rem clamp(1.5rem, 6vw, 5rem) 4rem;
+  color: white;
+  max-width: 920px;
+  position: relative;
+  animation: hero-in 0.9s ease-out both;
+}
 
-/* Full Screen Panels */
-.panel {
-  height: 25vh;
+.hero-brand {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.8rem, 9vw, 5.5rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: white;
+  margin: 0 0 1.25rem;
+  line-height: 1;
+  text-shadow: 0 0 40px var(--synapse-cyan-glow);
+  animation: brand-pulse 4s ease-in-out infinite;
+}
+
+.hero-headline {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 600;
+  font-size: clamp(1.15rem, 2.8vw, 1.65rem);
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+  margin: 0 0 1.25rem;
+  color: var(--synapse-cyan);
+  max-width: 18ch;
+  animation: hero-in 0.9s ease-out 0.15s both;
+}
+
+.hero-support {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  line-height: 1.65;
+  color: var(--synapse-muted);
+  max-width: 42rem;
+  margin: 0 0 2rem;
+  animation: hero-in 0.9s ease-out 0.3s both;
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.25rem;
+  animation: hero-in 0.9s ease-out 0.45s both;
+}
+
+.cta-primary,
+.cta-secondary {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.85rem 1.5rem;
+  transition: color 0.25s ease, background 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cta-primary {
+  color: #041018;
+  background: var(--synapse-cyan);
+  border: 1px solid transparent;
+}
+
+.cta-primary:hover {
+  background: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px var(--synapse-cyan-glow);
+}
+
+.cta-secondary {
+  color: var(--synapse-cyan);
+  background: transparent;
+  border: 1px solid rgba(0, 255, 255, 0.45);
+}
+
+.cta-secondary:hover {
+  color: white;
+  border-color: rgba(0, 255, 255, 0.8);
+  transform: translateY(-2px);
+}
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes brand-pulse {
+  0%, 100% { text-shadow: 0 0 30px var(--synapse-cyan-glow); }
+  50% { text-shadow: 0 0 55px rgba(0, 255, 255, 0.55); }
+}
+
+/* ===== NAVIGATION PANELS (scoped to landing .page) ===== */
+.page .panel {
+  min-height: 28vh;
   display: flex;
   justify-content: center;
   align-items: center;
   color: white;
-  background: rgba(255, 255, 255, 0.2);
-  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  background: rgba(8, 12, 18, 0.45);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
   flex-direction: column;
   text-align: center;
+  padding: 2rem 1.5rem;
+  transition: background 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
-.panel:hover {
-  background: rgba(255, 255, 255, 0.12);
+.page .panel h2 {
+  margin: 0;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  transition: text-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.page .panel:hover {
+  background: rgba(8, 16, 24, 0.55);
   backdrop-filter: blur(10px);
-  box-shadow: 0 0 25px rgba(0, 255, 255, 0.4);
-  border-color: rgba(0, 255, 255, 0.3);
+  box-shadow: inset 0 0 60px rgba(0, 255, 255, 0.08);
+  border-color: rgba(0, 255, 255, 0.25);
 }
 
-
-.panel:hover h1 {
+.page .panel:hover h2 {
   text-shadow: 0 0 15px rgba(0, 255, 255, 0.8);
   transform: translateY(-3px);
-  transition: 0.3s ease;
 }
 
-
-.panel p {
-  opacity: 0;
-  max-height: 0;
-  overflow: hidden;
-  transition: opacity 0.4s ease, max-height 0.4s ease;
-  margin-top: 0.5rem;
-  font-family: orbitron, sans-serif;
-  transition: opacity 0.6s ease 0.15s, max-height 0.6s ease;
-}
-
-.panel:hover p {
-  opacity: 1;
-  max-height: 200px; /* adjust depending on paragraph length */
-}
-
-.panel-link {
-  display: block;                  /* allow height transitions */
+.page .panel > p {
   opacity: 0;
   max-height: 0;
   overflow: hidden;
   margin-top: 0.5rem;
   font-family: 'Orbitron', sans-serif;
-  color: rgba(0,255,255,0.8);
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  color: var(--synapse-muted);
+  transition: opacity 0.6s ease 0.1s, max-height 0.6s ease;
+}
+
+.page .panel:hover > p {
+  opacity: 1;
+  max-height: 200px;
+}
+
+.page .panel .panel-link {
+  display: block;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  margin-top: 0.5rem;
+  font-family: 'Orbitron', sans-serif;
+  color: var(--synapse-cyan-soft);
   text-decoration: none;
   font-weight: 600;
   transition: opacity 0.6s ease 0.15s, max-height 0.6s ease, color 0.3s;
 }
 
-/* reveal the link when the parent panel is hovered (same pattern as .panel p) */
-.panel:hover .panel-link,
-.panel:focus-within .panel-link {
+.page .panel:hover .panel-link,
+.page .panel:focus-within .panel-link {
   opacity: 1;
-  max-height: 200px; /* adjust as needed */
+  max-height: 200px;
 }
 
-/* subtle hover style for the link itself */
-.panel-link:hover {
+.page .panel .panel-link:hover {
   color: white;
   transform: translateY(-1px);
 }
 
-.panel img {
+.page .panel img {
   margin: 0 10px;
   opacity: 0;
   max-height: 0;
   overflow: hidden;
-  transition: opacity 0.4s ease, max-height 0.4s ease;
   margin-top: 0.5rem;
-  font-family: orbitron, sans-serif;
   transition: opacity 0.6s ease 0.15s, max-height 0.6s ease;
   background-color: transparent;
 }
 
-.panel:hover img {
+.page .panel:hover img {
   opacity: 1;
-  max-height: 100px; /* adjust depending on image size */
+  max-height: 100px;
+}
+
+.contact-methods {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
 }
 
 .contact-methods img:hover {
@@ -113,38 +240,50 @@ html, body {
   filter: drop-shadow(0 0 10px rgba(0, 238, 255, 0.9));
 }
 
-/* ===== MOBILE LAYOUT ===== */
+/* ===== MOBILE ===== */
 @media screen and (max-width: 768px) {
-  .panel {
-    min-height: auto;
-    height: auto;
-    padding: 2rem 1rem;
+  .page {
+    background-attachment: scroll;
+  }
+
+  .hero {
+    min-height: 100svh;
+    padding: 5.5rem 1.25rem 3rem;
+    align-items: stretch;
+  }
+
+  .hero-headline {
+    max-width: none;
+  }
+
+  .hero-cta {
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    align-items: stretch;
+  }
+
+  .cta-primary,
+  .cta-secondary {
     text-align: center;
   }
 
-  .panel p,
-  .panel .panel-link,
-  .panel img {
+  .page .panel {
+    min-height: auto;
+    height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .page .panel > p,
+  .page .panel .panel-link,
+  .page .panel img {
     opacity: 1 !important;
     max-height: none !important;
   }
 
-  h1 {
+  h2 {
     font-size: clamp(1.5rem, 6vw, 2.5rem);
   }
 
   p {
     font-size: clamp(0.9rem, 4vw, 1.2rem);
-  }
-
-  .contact-methods {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
-    margin-top: 1rem;
   }
 }
