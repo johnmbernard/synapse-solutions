@@ -5,11 +5,45 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background: #050508;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+.site-logo {
+  position: fixed;
+  top: 14px;
+  left: 14px;
+  width: 85px;
+  height: auto;
+  z-index: 9999;
+  border-radius: 6px;
+  background: rgba(0, 255, 255);
+  padding: 4px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  opacity: 0.4;
+  max-height: none !important;
+  transition: transform 160ms ease, opacity 160ms ease;
+}
+
+.site-logo:hover {
+  transform: scale(1.05);
+  opacity: 0.95;
+}
+
+.logo-link {
+  display: contents;
+}
+
+.contact-methods {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
 }
 
 

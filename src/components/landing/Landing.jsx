@@ -4,43 +4,89 @@ import linkedinicon from "/linkedin_icon.png";
 import phoneicon from "/phone_icon.png";
 import emailicon from "/email_icon.png";
 import { Link } from "react-router-dom";
-import synapseLogo from '/synapseLogo.png';
-
+import synapseLogo from "/synapseLogo.png";
 
 export default function Landing() {
   return (
     <div className="page">
-      <img src={synapseLogo} alt="Synapse Solutions Logo" className="site-logo" />
+      <img
+        src={synapseLogo}
+        alt="Synapse Solutions Logo"
+        className="site-logo"
+      />
+
+      <section className="hero" aria-label="Synapse Solutions">
+        <p className="hero-brand">Synapse</p>
+        <h1 className="hero-headline">
+          AI systems. Infrastructure. Architecture that scales.
+        </h1>
+        <p className="hero-support">
+          We design and deliver enterprise AI platforms — from model pipelines
+          and inference fabric to the software architectures that run them in
+          production.
+        </p>
+        <div className="hero-cta">
+          <Link to="/services" className="cta-primary">
+            Explore services
+          </Link>
+          <a href="#contact" className="cta-secondary">
+            Talk to us
+          </a>
+        </div>
+      </section>
+
       <section id="about" className="panel">
-        <h1>About</h1>
-        <p>Learn more about Synapse.</p>
-        <Link to="/about" className="panel-link" >→ Explore</Link>
+        <h2>About</h2>
+        <p>Enterprise AI consulting rooted in systems thinking.</p>
+        <Link to="/about" className="panel-link">
+          → Explore
+        </Link>
       </section>
 
       <section id="services" className="panel">
-        <h1>Services</h1>
-        <p>Project Management | Platform | AI | Consulting</p>
-        <Link to="/services" className="panel-link" >→ Explore</Link>
+        <h2>Services</h2>
+        <p>AI Systems · AI Infrastructure · Enterprise Architecture</p>
+        <Link to="/services" className="panel-link">
+          → Explore
+        </Link>
       </section>
 
       <section id="solutions" className="panel">
-        <h1>Solutions</h1>
-        <p>Custom Software | Data Analytics | Machine Learning</p>
-        <Link to="/solutions" className="panel-link" >→ Explore</Link>
+        <h2>Solutions</h2>
+        <p>Intelligent products that put AI to work for delivery teams.</p>
+        <Link to="/solutions" className="panel-link">
+          → Explore
+        </Link>
       </section>
 
       <section id="contact" className="panel">
-        <h1>Contact</h1>
-        <p>Get in touch with Synapse.</p>
-        <div id="contact" className="contact-methods">
-          <a href="https://www.linkedin.com/company/synapsesolutionsllc" target="_blank" rel="noopener noreferrer">
-            <img src={linkedinicon} alt="LinkedIn" style={{ width: "40px", height: "40px"}}/>
+        <h2>Contact</h2>
+        <p>Ready to architect your AI future?</p>
+        <div className="contact-methods">
+          <a
+            href="https://www.linkedin.com/company/synapsesolutionsllc"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src={linkedinicon}
+              alt="LinkedIn"
+              style={{ width: "40px", height: "40px" }}
+            />
           </a>
           <a href="tel:+13015584771">
-            <img src={phoneicon} alt="Phone" style={{ width: "40px", height: "40px"}}/>
+            <img
+              src={phoneicon}
+              alt="Phone"
+              style={{ width: "40px", height: "40px" }}
+            />
           </a>
           <a href="mailto:jmbernard@synapsesolves.com">
-            <img src={emailicon} alt="Email" style={{ width: "40px", height: "40px"}}/>
+            <img
+              src={emailicon}
+              alt="Email"
+              style={{ width: "40px", height: "40px" }}
+            />
           </a>
         </div>
       </section>
