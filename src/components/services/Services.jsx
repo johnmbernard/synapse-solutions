@@ -9,22 +9,22 @@ import synapseLogo from "/synapseLogo.png";
 export default function Services() {
   const services = [
     {
-      title: "AI Systems & Strategy",
-      desc: "From use-case selection to production models — we design AI systems that create measurable enterprise value, not experiments that stall.",
+      title: "AI Solutions",
+      desc: "Productized AI systems and solution design — from strategy through operable platforms in the Solutions portfolio.",
       mark: "01",
-      id: "ai-systems",
+      id: "ai-solutions",
     },
     {
-      title: "AI Infrastructure",
-      desc: "GPU fleets, inference platforms, vector stores, and MLOps pipelines — the foundation that makes AI reliable, observable, and cost-aware at scale.",
+      title: "Software Delivery",
+      desc: "Software solutions delivered quickly with agentic development practices — from scoped outcomes to production releases.",
       mark: "02",
-      id: "ai-infrastructure",
+      id: "software-delivery",
     },
     {
-      title: "Enterprise Software Architecture",
-      desc: "Reference architectures, integration patterns, and governance for AI-native applications that fit your enterprise landscape.",
+      title: "Platform & Infrastructure",
+      desc: "Enterprise platforms and infrastructure that support AI systems, agentic development, secure practices, and cost optimization.",
       mark: "03",
-      id: "enterprise-architecture",
+      id: "platform-infrastructure",
     },
   ];
 
@@ -39,11 +39,14 @@ export default function Services() {
       </a>
       <section className="services-intro">
         <p className="services-eyebrow">What we deliver</p>
-        <h1 className="services-title">AI. Infrastructure. Architecture.</h1>
+        <h1 className="services-title">
+          AI. Software delivery. Platforms.
+        </h1>
         <p className="services-lede">
-          Synapse partners with enterprises to design, build, and operationalize
-          AI — from strategy through the platforms and architectures that keep
-          it running in production.
+          Synapse partners with enterprises across three pillars — AI
+          solutions, software delivered with agentic practices, and the
+          platforms and infrastructure that keep both secure, efficient, and
+          production-ready.
         </p>
         <div className="services-grid">
           {services.map((service, index) => (
@@ -65,73 +68,72 @@ export default function Services() {
         </div>
       </section>
       <section className="services-details">
-        <div id="ai-systems" className="services-detail-card">
-          <h2>AI Systems & Strategy</h2>
+        <div id="ai-solutions" className="services-detail-card">
+          <h2>AI Solutions</h2>
           <p>
-            We help leadership teams decide where AI belongs — and then engineer
-            the systems that make those decisions real. That means framing
-            high-value use cases, selecting the right model approaches, and
-            designing human-in-the-loop workflows that earn trust across the
-            organization.{" "}
+            We help organizations decide where AI belongs — then design and
+            deliver the systems that make those decisions real. That includes
+            productized capabilities in our{" "}
+            <Link to="/solutions">Solutions</Link> portfolio and custom
+            solution work that turns ambition into operable platforms.{" "}
             <i>
               We do not chase demos — we engineer AI that survives contact with
               production.
             </i>
           </p>
-          <h3>Our AI Systems & Strategy services include:</h3>
+          <h3>Our AI Solutions services include:</h3>
           <ul className="ul">
-            <li>AI Opportunity Assessment & Roadmapping</li>
-            <li>LLM & Generative AI Solution Design</li>
-            <li>Agentic Workflows & Orchestration</li>
+            <li>AI Opportunity Assessment &amp; Roadmapping</li>
+            <li>LLM &amp; Generative AI Solution Design</li>
+            <li>Agentic Workflows &amp; Orchestration</li>
             <li>Retrieval-Augmented Generation (RAG) Systems</li>
-            <li>Model Evaluation, Guardrails & Safety</li>
-            <li>AI Governance, Risk & Responsible Use</li>
+            <li>Model Evaluation, Guardrails &amp; Safety</li>
+            <li>AI Governance, Risk &amp; Responsible Use</li>
           </ul>
         </div>
-        <div id="ai-infrastructure" className="services-detail-card">
-          <h2>AI Infrastructure</h2>
+        <div id="software-delivery" className="services-detail-card">
+          <h2>Software Delivery</h2>
           <p>
-            AI only creates lasting value when the infrastructure underneath it
-            is deliberate: compute that can scale, data pipelines that stay
-            trustworthy, and MLOps that turn models into operable services. We
-            build the inference fabric, training environments, and platform
-            tooling your teams need to ship and iterate safely.{" "}
+            Speed matters when the window is short. We deliver software
+            solutions quickly by combining clear scoping, modern engineering
+            practice, and agentic development workflows — so teams move from
+            defined outcomes to working software without the usual drag.{" "}
             <i>
-              We do not just deploy models — we engineer the substrate AI runs
-              on.
+              We do not confuse motion with progress — we ship software that
+              lands in production.
             </i>
           </p>
-          <h3>Our AI Infrastructure services include:</h3>
+          <h3>Our Software Delivery services include:</h3>
           <ul className="ul">
-            <li>Inference Platforms & Model Serving</li>
-            <li>GPU / Accelerator Fleet Architecture</li>
-            <li>MLOps, Feature Stores & Experiment Tracking</li>
-            <li>Vector Databases & Embedding Pipelines</li>
-            <li>Data Foundations for Training & Evaluation</li>
-            <li>Cost, Latency & Reliability Optimization</li>
+            <li>Outcome-Scoped Delivery Engagements</li>
+            <li>Agentic Development Practices &amp; Tooling</li>
+            <li>Application Design, Build &amp; Release</li>
+            <li>Backlog Shaping, Estimation &amp; Execution Support</li>
+            <li>Integration with Existing Enterprise Systems</li>
+            <li>Delivery Intelligence &amp; Operating Cadence</li>
           </ul>
         </div>
-        <div id="enterprise-architecture" className="services-detail-card">
-          <h2>Enterprise Software Architecture</h2>
+        <div id="platform-infrastructure" className="services-detail-card">
+          <h2>Platform &amp; Infrastructure</h2>
           <p>
-            Enterprise AI succeeds when it fits the systems already running the
-            business. We architect AI-native applications and integration
-            layers that respect security, compliance, and existing domain
-            boundaries — so new capabilities land without fracturing the
-            landscape.{" "}
+            Durable AI and fast software delivery both depend on the platform
+            underneath: compute and data foundations, secure access patterns,
+            observability, and cost-aware operations. We design enterprise
+            platforms and infrastructure that support AI systems, agentic
+            development, and the teams running them day to day.{" "}
             <i>
-              We do not bolt AI onto legacy sprawl — we design architectures that
-              absorb it cleanly.
+              We do not treat infrastructure as an afterthought — we engineer
+              the substrate work runs on.
             </i>
           </p>
-          <h3>Our Enterprise Software Architecture services include:</h3>
+          <h3>Our Platform &amp; Infrastructure services include:</h3>
           <ul className="ul">
-            <li>AI-Native Application Architecture</li>
-            <li>Event-Driven & Microservice Integration Patterns</li>
-            <li>API Strategy & Domain Boundaries</li>
-            <li>Security, Identity & Zero-Trust for AI Workloads</li>
-            <li>Reference Architectures & Technology Roadmaps</li>
-            <li>Modernization for AI-Ready Systems</li>
+            <li>Enterprise Platform Architecture &amp; Roadmaps</li>
+            <li>Inference, Serving &amp; MLOps Foundations</li>
+            <li>Secure Practices, Identity &amp; Zero-Trust Patterns</li>
+            <li>Cost, Latency &amp; Reliability Optimization</li>
+            <li>Data Foundations for Training, Evaluation &amp; Ops</li>
+            <li>Environments that Support Agentic Development</li>
           </ul>
           <p>
             <i>
@@ -143,7 +145,9 @@ export default function Services() {
       </section>
 
       <footer className="services-footer">
-        <p>Engineering intelligence. Shaping outcomes.</p>
+        <p>
+          AI solutions. Software delivered fast. Platforms that scale.
+        </p>
         <div id="contact" className="contact-methods">
           <a
             href="https://www.linkedin.com/company/synapsesolutionsllc"
