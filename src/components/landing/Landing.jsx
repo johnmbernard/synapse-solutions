@@ -53,7 +53,10 @@ export default function Landing() {
 
       <section id="solutions" className="panel">
         <h2>Solutions</h2>
-        <p>Intelligent products that put AI to work for delivery teams.</p>
+        <p>
+          Pathways, the Factory suite, and Disconnected AI — products for
+          delivery and edge environments.
+        </p>
         <Link to="/solutions" className="panel-link">
           → Explore
         </Link>
