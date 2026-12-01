@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Solutions.css";
 import synapseLogo from "/synapseLogo.png";
 
@@ -6,7 +7,7 @@ const factoryProducts = [
   {
     id: "proposal-factory",
     name: "Proposal Factory",
-    href: "#proposal-factory",
+    to: "/solutions/factory#proposal-factory",
     status: null,
     description:
       "Turn RFPs and statements of work into defensible timelines, staffing plans, cost estimates, and draft proposals — with a clear basis of estimate.",
@@ -14,7 +15,7 @@ const factoryProducts = [
   {
     id: "project-factory",
     name: "Project Factory",
-    href: "#project-factory",
+    to: "/solutions/factory#project-factory",
     status: null,
     description:
       "Convert an approved plan and estimate into an editable product backlog — epics, features, stories, and a delivery timeline teams can execute.",
@@ -22,7 +23,7 @@ const factoryProducts = [
   {
     id: "ai-software-factory",
     name: "AI Software Factory",
-    href: "#ai-software-factory",
+    to: "/solutions/factory#ai-software-factory",
     status: "Coming soon",
     description:
       "The next link in the factory suite: AI-assisted software delivery from defined work through build and release. Details coming soon.",
@@ -33,7 +34,7 @@ const otherProducts = [
   {
     id: "pathways",
     name: "Pathways",
-    href: "#pathways",
+    to: "/solutions/pathways",
     status: null,
     description:
       "AI-assisted delivery intelligence — capacity, schedule forecasting, dependency detection, and stakeholder reporting so teams spend less time coordinating and more time delivering.",
@@ -41,7 +42,7 @@ const otherProducts = [
   {
     id: "disconnected-ai",
     name: "Disconnected AI",
-    href: "#disconnected-ai",
+    to: "/solutions/disconnected-ai",
     status: null,
     description:
       "AI that keeps working in DDIL and other disconnected environments — build and package knowledge while connected, then run local intelligence when the network is limited, intermittent, or unavailable.",
@@ -52,9 +53,9 @@ function ProductTile({ product }) {
   const isComingSoon = Boolean(product.status);
 
   return (
-    <a
+    <Link
       id={product.id}
-      href={product.href}
+      to={product.to}
       className={`product-tile${isComingSoon ? " product-tile--soon" : ""}`}
     >
       <div className="product-tile-header">
@@ -64,7 +65,7 @@ function ProductTile({ product }) {
         ) : null}
       </div>
       <p>{product.description}</p>
-    </a>
+    </Link>
   );
 }
 
