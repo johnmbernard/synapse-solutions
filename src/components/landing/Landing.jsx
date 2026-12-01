@@ -18,12 +18,12 @@ export default function Landing() {
       <section className="hero" aria-label="Synapse Solutions">
         <p className="hero-brand">Synapse</p>
         <h1 className="hero-headline">
-          AI systems. Infrastructure. Architecture that scales.
+          AI solutions. Software delivered fast. Platforms that scale.
         </h1>
         <p className="hero-support">
-          We design and deliver enterprise AI platforms — from model pipelines
-          and inference fabric to the software architectures that run them in
-          production.
+          We build AI products, ship software with agentic development
+          practices, and design the enterprise platforms and infrastructure that
+          keep those systems secure, efficient, and production-ready.
         </p>
         <div className="hero-cta">
           <Link to="/services" className="cta-primary">
@@ -37,7 +37,10 @@ export default function Landing() {
 
       <section id="about" className="panel">
         <h2>About</h2>
-        <p>Enterprise AI consulting rooted in systems thinking.</p>
+        <p>
+          Three pillars: AI solutions, rapid software delivery, and enterprise
+          platforms.
+        </p>
         <Link to="/about" className="panel-link">
           → Explore
         </Link>
@@ -45,7 +48,7 @@ export default function Landing() {
 
       <section id="services" className="panel">
         <h2>Services</h2>
-        <p>AI Systems · AI Infrastructure · Enterprise Architecture</p>
+        <p>AI Solutions · Software Delivery · Platform &amp; Infrastructure</p>
         <Link to="/services" className="panel-link">
           → Explore
         </Link>
@@ -64,7 +67,7 @@ export default function Landing() {
 
       <section id="contact" className="panel">
         <h2>Contact</h2>
-        <p>Ready to architect your AI future?</p>
+        <p>Ready to build what comes next?</p>
         <div className="contact-methods">
           <a
             href="https://www.linkedin.com/company/synapsesolutionsllc"

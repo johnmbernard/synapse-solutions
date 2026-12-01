@@ -18,50 +18,53 @@ export default function About() {
       <section id="about" className="about-panel">
         <div className="about-content">
           <h1>About</h1>
-          <p className="tagline">Engineering intelligence. Shaping outcomes.</p>
-          <p className="description">
-            Synapse Solutions is an AI consulting and systems architecture
-            studio specializing in artificial intelligence, AI infrastructure,
-            and enterprise software design. We partner with organizations to
-            turn AI ambition into operable platforms and architectures.
+          <p className="tagline">
+            AI solutions. Software delivered fast. Platforms that scale.
           </p>
           <p className="description">
-            Our approach blends model fluency with infrastructure discipline and
-            enterprise architecture — so intelligence is not a side project, but
-            a first-class capability in your software landscape.
+            Synapse Solutions helps enterprises build what matters next —
+            across AI products, software delivered with agentic development
+            practices, and the platform and infrastructure foundations those
+            systems depend on.
           </p>
           <p className="description">
-            Rooted in insight, grounded in execution. True innovation in AI
-            requires clarity of purpose, sound systems design, and relentless
-            focus on impact.
+            AI is one pillar of the work, not the whole story. We ship software
+            quickly when speed is the advantage, and we design secure,
+            cost-aware platforms so teams can iterate without trading away
+            reliability or control.
+          </p>
+          <p className="description">
+            Rooted in insight, grounded in execution. Durable outcomes come from
+            clear purpose, sound systems design, and a relentless focus on
+            impact.
           </p>
         </div>
         <div className="values">
           <div>
             Precision
             <p className="value-description">
-              Architecting AI systems with rigor — measurable outcomes, clear
-              boundaries, and production-grade quality.
+              Rigorous delivery — measurable outcomes, clear boundaries, and
+              production-grade quality across products, software, and platforms.
             </p>
           </div>
           <div>
             Adaptability
             <p className="value-description">
-              Evolving with model advances, infrastructure shifts, and the
-              realities of enterprise change.
+              Evolving with model advances, agentic tooling, infrastructure
+              shifts, and the realities of enterprise change.
             </p>
           </div>
           <div>
             Collaboration
             <p className="value-description">
-              Partnering with engineering, data, and business leaders to ship AI
-              that the organization can own.
+              Partnering with engineering, platform, and business leaders to
+              ship capabilities the organization can own.
             </p>
           </div>
           <div>
             Impact
             <p className="value-description">
-              Focused on durable value — systems that scale, govern well, and
+              Focused on durable value — systems that scale, stay secure, and
               change how work gets done.
             </p>
           </div>
@@ -71,15 +74,20 @@ export default function About() {
         <div className="mission-card">
           <h3>Our Purpose</h3>
           <p>
-            To engineer clarity in complex AI systems — helping enterprises
-            architect infrastructure and scale intelligence with confidence.
+            To help enterprises move from ambition to operable systems —
+            shipping AI solutions, accelerating software delivery, and
+            strengthening the platforms underneath both.
           </p>
         </div>
         <div className="focus-areas">
-          <div className="focus-item">AI Systems & Strategy</div>
-          <div className="focus-item">AI Infrastructure & MLOps</div>
-          <div className="focus-item">Enterprise Software Architecture</div>
-          <div className="focus-item">Intelligent Products & Automation</div>
+          <div className="focus-item">AI Solutions &amp; Products</div>
+          <div className="focus-item">
+            Software Delivery &amp; Agentic Practices
+          </div>
+          <div className="focus-item">
+            Enterprise Platform &amp; Infrastructure
+          </div>
+          <div className="focus-item">Security, Cost &amp; Operability</div>
         </div>
       </section>
       <footer className="about-footer">

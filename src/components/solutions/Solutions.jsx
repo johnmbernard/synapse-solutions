@@ -81,12 +81,12 @@ export default function Solutions() {
 
       <section className="solutions-intro">
         <div className="solutions-hero">
-          <p className="solutions-eyebrow">Intelligent products</p>
+          <p className="solutions-eyebrow">AI solutions portfolio</p>
           <h1>Solutions</h1>
           <p className="tagline">
-            Software and AI products that turn ambition into operable systems —
-            from proposal and planning through delivery, and into environments
-            where connectivity cannot be assumed.
+            Productized AI and delivery capabilities — from proposal and
+            planning through software execution, and into environments where
+            connectivity cannot be assumed.
           </p>
         </div>
       </section>
@@ -124,7 +124,7 @@ export default function Solutions() {
       </section>
 
       <footer className="solutions-footer">
-        Building the future of intelligent enterprise systems.
+        AI solutions. Software delivered fast. Platforms that scale.
       </footer>
     </div>
   );
