@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Services.css";
 import linkedinicon from "/linkedin_icon.png";
 import phoneicon from "/phone_icon.png";
@@ -134,15 +135,8 @@ export default function Services() {
           </ul>
           <p>
             <i>
-              See intelligent delivery in action with our product,{" "}
-              <a
-                href="https://synapsesolves.com/solutions/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Pathways
-              </a>
-              .
+              See how we productize delivery intelligence across our{" "}
+              <Link to="/solutions">Solutions</Link> portfolio.
             </i>
           </p>
         </div>
